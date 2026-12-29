@@ -1,0 +1,7 @@
+# Provenance and limits
+
+The official ICS [supplementary chart page](https://stratigraphy.org/supplementary) identifies version 2026/06 and links its manually produced English PDF, [static chart](https://stratigraphy.org/ICSchart/ChronostratChart2026-06.pdf). Consulted 29 December 2026. Read the period boundaries from that one PDF and visually cross-checked the printed labels against the period columns. The data subset includes only Phanerozoic system/period and era names, central numerical ages and shown ± values. The static snapshot has 23.04 Ma at the Paleogene–Neogene boundary; other charts or digital representations can differ. Present is represented as 0. No official diagram, color classification, trademark, logo or artwork is reproduced. The abstract stone section and original muted editorial palette are not a physical section or a geological map.
+
+ICS citation: Cohen, K.M., Harper, D.A.T., Gibbard, P.L. & Car, N. (2025, updated), The ICS international chronostratigraphic chart this decade, Episodes 48:105–115. The chart notes that numerical ages can change and GSSPs formally define Phanerozoic units. Numerical differences in this project are central estimates and no propagated uncertainty is supplied.
+
+The official [Global Game Jam history](https://globalgamejam.org/history) identifies the 2020 theme Repair. Restoring a consistent timeline register is broad conceptual inspiration only. No entry, prize, affiliation or participant code/art.
