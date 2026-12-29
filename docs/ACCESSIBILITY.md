@@ -1,0 +1,3 @@
+# Accessibility
+
+Native period/focus selects, index buttons, reset and age range support pointer, keyboard and touch. The period and numeric values appear in an accessible table with row/column headings, and selected row has aria-pressed state. The SVG context and focused range have descriptive labels and a separate numeric readout. Duration does not depend on color interpretation; each selected interval has a full receipt. The two axis endpoints indicate direction. Table scroll remains confined within its own region on narrow screens. No animation, sound or time-sensitive tasks. Scoped checks are not a formal WCAG certification.
