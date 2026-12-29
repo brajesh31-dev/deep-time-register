@@ -1,0 +1,3 @@
+# Security
+
+Static educational timeline, no accounts, credential input, tracking, storage, backend or external runtime requests. Numerical state is bounded by local data; text uses textContent and SVG numeric attributes. Test server serves only known static paths on loopback. Report concerns through GitHub Security where available, with minimal benign reproduction and affected commit. Don't post secrets publicly. No response SLA.
