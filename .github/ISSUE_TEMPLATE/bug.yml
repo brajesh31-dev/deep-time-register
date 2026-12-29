@@ -1,0 +1,16 @@
+name: Age register discrepancy
+description: Report reproducible date or interaction discrepancy
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: selection
+    attributes:
+      label: Period, focus range, probe position and data revision
+    validations:
+      required: true
+  - type: textarea
+    id: values
+    attributes:
+      label: Expected versus actual values, browser and viewport
+    validations:
+      required: true
