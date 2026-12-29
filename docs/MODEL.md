@@ -1,0 +1,7 @@
+# Linear age model
+
+All central boundaries are integers representing thousandths of a Ma, with 538800 oldest and 0 Present. Twelve intervals use adjacent boundaries. Duration = older−younger and percentage = duration/538800×100. These arithmetic values are not more precise geological dates. Source labels retain printed decimals/uncertainties independently of integer storage. A missing uncertainty is not zero. No error propagation is attempted.
+
+Focus modes: whole [538800,0], Paleozoic [538800,251902], Mesozoic [251902,66000], Cenozoic [66000,0], selected [older, younger] for each period. In a focus [O,Y], intersection with interval [o,y] is hi=min(O,o), lo=max(Y,y); include if hi>lo. SVG x=10+600×(O−hi)/(O−Y), width=600×(hi−lo)/(O−Y). Ordered segments fill exactly 600 diagram units with no gaps/overlaps. The full context always uses [538800,0], and its focus rectangle is the same transformation of the focus range. Selection is a separate underline, not width distortion.
+
+Probe step p is integer 0…1000; age=O−(O−Y)×p/1000. Internal numerical boundaries are assigned to the younger period (older inclusive, younger exclusive for age measured backwards), and Present to Quaternary. The exact younger focus endpoint may therefore be outside that focus interval. All ratios are mathematical central-estimate transformations, not real rock-age inference.
