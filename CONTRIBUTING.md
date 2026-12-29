@@ -1,0 +1,3 @@
+# Contributing
+
+Retain a single cited chart version, verify proposed boundary changes against printed source and update labels, uncertainties and model fixtures together. Do not mix dynamic and static values without an explicit migration and provenance. Preserve genuine proportional widths and exact range/probe invariants, keyboard/native controls and narrow viewport behavior. Original visuals only; avoid hazard, field guidance or unsupported geological inference.
